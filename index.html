@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transclase Free — 帮你听懂每一节课</title>
+<meta name="description" content="Transclase Free 课堂实时翻译：系统离线引擎，实时双语字幕，无需账号，不保存录音。">
+<meta property="og:title" content="Transclase Free">
+<meta property="og:description" content="帮你听懂每一节课。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<script>
+  (function () {
+    var saved = null;
+    var q = null;
+    try { saved = localStorage.getItem("transclasefree.lang"); } catch (e) {}
+    try { q = new URLSearchParams(location.search).get("lang"); } catch (e) {}
+    var sys = (navigator.language || "en").toLowerCase().indexOf("zh") === 0 ? "zh" : "en";
+    var lang = (q === "zh" || q === "en") ? q : (saved || sys);
+    document.documentElement.setAttribute("data-lang", lang);
+    document.documentElement.setAttribute("lang", lang === "zh" ? "zh-Hans" : "en");
+  })();
+</script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="wordmark" href="index.html">
+    <span class="glyph" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span>Transclase Free</span>
+  </a>
+  <div class="nav-right">
+    <a href="support.html"><span class="zh">支持</span><span class="en">Support</span></a>
+    <a href="privacy.html"><span class="zh">隐私</span><span class="en">Privacy</span></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="zh">中文</button>
+      <button type="button" data-set="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">
+      <span class="zh">免费课堂翻译</span>
+      <span class="en">Free classroom translation</span>
+    </p>
+
+    <h1 class="display">
+      <span class="zh">帮你听懂每一节课。</span>
+      <span class="en">Hear every word.</span>
+    </h1>
+
+    <p class="sub">
+      <span class="zh">打开麦克风，演讲者说的每一句话都会实时变成双语字幕。</span>
+      <span class="en">Open the mic and every sentence becomes live bilingual captions.</span>
+    </p>
+
+    <p class="cta">
+      <!-- 上架后把 href 换成真实的 App Store 链接 -->
+      <a class="btn-store" href="#" data-store-link>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M17.05 12.53c-.02-2.02 1.65-2.99 1.72-3.04-.94-1.37-2.4-1.56-2.92-1.58-1.24-.13-2.42.73-3.05.73-.63 0-1.6-.71-2.63-.69-1.35.02-2.6.79-3.29 2-1.4 2.43-.36 6.03 1.01 8 .67.97 1.46 2.06 2.5 2.02 1-.04 1.38-.65 2.6-.65 1.21 0 1.55.65 2.61.63 1.08-.02 1.76-.99 2.42-1.96.76-1.12 1.07-2.2 1.09-2.26-.02-.01-2.09-.8-2.11-3.2zM15.1 6.6c.55-.67.92-1.6.82-2.53-.79.03-1.75.53-2.32 1.2-.51.59-.96 1.54-.84 2.45.88.07 1.79-.45 2.34-1.12z"/></svg>
+        <span class="zh">在 App Store 下载</span>
+        <span class="en">Download on the App Store</span>
+      </a>
+    </p>
+
+    <p class="coming">
+      <span class="zh">iPhone · iPad · Mac　需要 iOS 26 或更高</span>
+      <span class="en">iPhone · iPad · Mac　Requires iOS 26 or later</span>
+    </p>
+
+    <div class="figure">
+      <div class="phone">
+        <img src="img/app-screen.png" alt="Transclase Free 实时双语字幕界面" width="1206" height="2622">
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="pillars">
+      <div class="pillar">
+        <h2><span class="zh">实时双语字幕</span><span class="en">Live captions</span></h2>
+        <p><span class="zh">原文在上，译文在下，逐句对照。</span><span class="en">Original above, translation below.</span></p>
+      </div>
+      <div class="pillar">
+        <h2><span class="zh">系统离线翻译</span><span class="en">Offline engine</span></h2>
+        <p><span class="zh">下载语言包后，不联网也能用。</span><span class="en">Works without a network.</span></p>
+      </div>
+      <div class="pillar">
+        <h2><span class="zh">无需账号</span><span class="en">No account</span></h2>
+        <p><span class="zh">没有注册，没有设置，打开就用。</span><span class="en">No sign-up, no settings.</span></p>
+      </div>
+      <div class="pillar">
+        <h2><span class="zh">声音不出本机</span><span class="en">Stays on device</span></h2>
+        <p><span class="zh">不录音，不上传，不保存。</span><span class="en">No recordings, no uploads.</span></p>
+      </div>
+    </section>
+
+    <section class="detail">
+      <div class="feature">
+        <div>
+          <h2><span class="no">01</span><span class="zh">实时双语字幕</span><span class="en">Live bilingual captions</span></h2>
+          <p>
+            <span class="zh">语音识别与翻译同步进行。演讲者说完一句，原文和译文就会同时出现在屏幕上，逐句对齐，字幕自动跟随，不需要手动滚动。</span>
+            <span class="en">Speech recognition and translation run together. Each sentence appears with its translation, aligned line by line, and the captions follow the speaker automatically.</span>
+          </p>
+        </div>
+        <div class="art">
+          <svg viewBox="0 0 420 150" role="img" aria-label="双语字幕示意">
+            <line x1="20" y1="40" x2="250" y2="40" stroke-width="6" stroke-linecap="round"/>
+            <line class="pale" x1="20" y1="64" x2="390" y2="64" stroke-width="6" stroke-linecap="round"/>
+            <line x1="20" y1="92" x2="210" y2="92" stroke-width="6" stroke-linecap="round"/>
+            <line class="pale" x1="20" y1="116" x2="330" y2="116" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <h2><span class="no">02</span><span class="zh">系统离线翻译</span><span class="en">System offline translation</span></h2>
+          <p>
+            <span class="zh">使用 Apple 系统内置的翻译引擎，并配合设备端语音识别。在系统设置中下载对应语言包后，整个翻译过程都在本机完成，教室信号不好也能继续使用。</span>
+            <span class="en">Uses Apple's built-in translation engine together with on-device speech recognition. Once a language pack is downloaded, everything runs locally — even without a signal.</span>
+          </p>
+        </div>
+        <div class="art">
+          <svg viewBox="0 0 420 150" role="img" aria-label="离线翻译示意">
+            <circle cx="70" cy="78" r="30" stroke-width="6" fill="none"/>
+            <path d="M40 78h60M70 48c16 16 16 44 0 60M70 48c-16 16-16 44 0 60" stroke-width="4" fill="none"/>
+            <line x1="150" y1="78" x2="300" y2="78" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"/>
+            <rect x="330" y="48" width="60" height="60" rx="14" stroke-width="6" fill="none"/>
+            <path d="M350 78l10 10 20-22" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <h2><span class="no">03</span><span class="zh">隐私，从设计开始</span><span class="en">Private by design</span></h2>
+          <p>
+            <span class="zh">没有账号，没有广告，没有第三方统计 SDK。音频只在内存中处理，不保存录音，也不生成逐字稿文件。</span>
+            <span class="en">No accounts, no ads, no third-party analytics. Audio is processed in memory — nothing is recorded or saved.</span>
+          </p>
+        </div>
+        <div class="art">
+          <svg viewBox="0 0 420 150" role="img" aria-label="隐私示意">
+            <path d="M210 30l52 20v38c0 28-22 44-52 52-30-8-52-24-52-52V50z" stroke-width="6" fill="none"/>
+            <path d="M190 80l14 14 28-30" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="foot">
+    <span>© 2026 Transclase</span>
+    <a href="privacy.html"><span class="zh">隐私政策</span><span class="en">Privacy</span></a>
+    <a href="support.html"><span class="zh">支持</span><span class="en">Support</span></a>
+    <a href="mailto:leocadro@outlook.com">leocadro@outlook.com</a>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var buttons = document.querySelectorAll(".lang button");
+    function sync() {
+      var lang = root.getAttribute("data-lang");
+      buttons.forEach(function (b) {
+        b.classList.toggle("active", b.getAttribute("data-set") === lang);
+      });
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var next = b.getAttribute("data-set");
+        root.setAttribute("data-lang", next);
+        root.setAttribute("lang", next === "zh" ? "zh-Hans" : "en");
+        try { localStorage.setItem("transclasefree.lang", next); } catch (e) {}
+        sync();
+      });
+    });
+    sync();
+  })();
+</script>
+
+</body>
+</html>

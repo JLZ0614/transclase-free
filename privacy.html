@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 — Transclase Free</title>
+<meta name="description" content="Transclase Free 隐私政策：不收集数据，语音识别与翻译均在设备上完成，不保存录音。">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<script>
+  (function () {
+    var saved = null;
+    var q = null;
+    try { saved = localStorage.getItem("transclasefree.lang"); } catch (e) {}
+    try { q = new URLSearchParams(location.search).get("lang"); } catch (e) {}
+    var sys = (navigator.language || "en").toLowerCase().indexOf("zh") === 0 ? "zh" : "en";
+    var lang = (q === "zh" || q === "en") ? q : (saved || sys);
+    document.documentElement.setAttribute("data-lang", lang);
+    document.documentElement.setAttribute("lang", lang === "zh" ? "zh-Hans" : "en");
+  })();
+</script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="wordmark" href="index.html">
+    <span class="glyph" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span>Transclase Free</span>
+  </a>
+  <div class="nav-right">
+    <a href="support.html"><span class="zh">支持</span><span class="en">Support</span></a>
+    <a href="privacy.html"><span class="zh">隐私</span><span class="en">Privacy</span></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="zh">中文</button>
+      <button type="button" data-set="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="doc">
+      <h1><span class="zh">隐私政策</span><span class="en">Privacy Policy</span></h1>
+      <p class="lede">
+        <span class="zh">Transclase Free 不收集、不传输、不保存你的任何个人数据。</span>
+        <span class="en">Transclase Free does not collect, transmit, or store any personal data.</span>
+      </p>
+      <p class="date">
+        <span class="zh">生效日期：2026 年 12 月 17 日</span>
+        <span class="en">Effective: December 17, 2026</span>
+      </p>
+
+      <div class="prose">
+        <h2><span class="zh">我们收集的信息</span><span class="en">Information we collect</span></h2>
+        <p>
+          <span class="zh">没有。本 App 没有账号系统，不需要注册或登录，也不收集姓名、邮箱、位置、设备标识符或其他个人信息。</span>
+          <span class="en">None. The app has no account system, requires no sign-up or login, and does not collect your name, email, location, device identifiers, or any other personal information.</span>
+        </p>
+
+        <h2><span class="zh">麦克风与语音识别</span><span class="en">Microphone and speech recognition</span></h2>
+        <p>
+          <span class="zh">当你开始翻译时，App 会请求麦克风权限，并使用系统的设备端语音识别把讲话转写成文字。音频只在处理的那一刻存在于内存中，不会被上传，也不会被保存为录音文件。免费版不保存逐字稿。</span>
+          <span class="en">When you start translating, the app asks for microphone access and uses the system's on-device speech recognition to transcribe speech. Audio exists only in memory while it is being processed; it is never uploaded and never saved as a recording. The free version does not save transcripts.</span>
+        </p>
+
+        <h2><span class="zh">翻译</span><span class="en">Translation</span></h2>
+        <p>
+          <span class="zh">翻译使用 Apple 系统内置的翻译引擎，在设备上完成。只有在你下载离线语言包时，系统会通过网络获取语言资源；这一过程不经过我们，我们也不会收到或存储任何内容。</span>
+          <span class="en">Translation uses Apple's built-in translation engine and runs on device. A network connection is used only when the system downloads an offline language pack; that request does not go through us, and we never receive or store any content.</span>
+        </p>
+
+        <h2><span class="zh">存储</span><span class="en">Storage</span></h2>
+        <p>
+          <span class="zh">免费版不把录音或逐字稿写入磁盘。App 只在本机保存必要的偏好设置（例如你选择的语言对），这些信息不会离开设备。</span>
+          <span class="en">The free version does not write recordings or transcripts to disk. The app stores only the preferences it needs on-device (such as your chosen language pair), and that information never leaves the device.</span>
+        </p>
+
+        <h2><span class="zh">分析与广告</span><span class="en">Analytics and advertising</span></h2>
+        <p>
+          <span class="zh">本 App 不包含广告，不接入任何第三方统计、追踪或崩溃上报 SDK，也不进行跨 App 跟踪。</span>
+          <span class="en">The app contains no advertising and integrates no third-party analytics, tracking, or crash-reporting SDKs. It does not track you across apps.</span>
+        </p>
+
+        <h2><span class="zh">儿童隐私</span><span class="en">Children's privacy</span></h2>
+        <p>
+          <span class="zh">由于本 App 不收集任何个人信息，它不会有意或无意地收集儿童的个人数据。</span>
+          <span class="en">Because the app collects no personal information, it does not knowingly or unknowingly collect personal data from children.</span>
+        </p>
+
+        <h2><span class="zh">第三方</span><span class="en">Third parties</span></h2>
+        <p>
+          <span class="zh">我们不会向任何第三方出售、出租或共享你的数据。App 使用 Apple 提供的系统框架（语音识别、翻译、音频），这些框架受 Apple 的隐私政策约束。</span>
+          <span class="en">We do not sell, rent, or share your data with any third party. The app uses system frameworks provided by Apple (speech recognition, translation, audio), which are governed by Apple's privacy policy.</span>
+        </p>
+
+        <h2><span class="zh">政策变更</span><span class="en">Changes to this policy</span></h2>
+        <p>
+          <span class="zh">如果本政策发生变化，我们会更新本页面并修改生效日期。重大变化会在 App 更新说明中提示。</span>
+          <span class="en">If this policy changes, we will update this page and its effective date. Significant changes will be noted in the app's release notes.</span>
+        </p>
+
+        <h2><span class="zh">联系我们</span><span class="en">Contact</span></h2>
+        <p>
+          <span class="zh">对本政策有任何疑问，欢迎发邮件至 <a href="mailto:leocadro@outlook.com">leocadro@outlook.com</a>。</span>
+          <span class="en">Questions about this policy? Email <a href="mailto:leocadro@outlook.com">leocadro@outlook.com</a>.</span>
+        </p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="foot">
+    <span>© 2026 Transclase</span>
+    <a href="privacy.html"><span class="zh">隐私政策</span><span class="en">Privacy</span></a>
+    <a href="support.html"><span class="zh">支持</span><span class="en">Support</span></a>
+    <a href="mailto:leocadro@outlook.com">leocadro@outlook.com</a>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var buttons = document.querySelectorAll(".lang button");
+    function sync() {
+      var lang = root.getAttribute("data-lang");
+      buttons.forEach(function (b) {
+        b.classList.toggle("active", b.getAttribute("data-set") === lang);
+      });
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var next = b.getAttribute("data-set");
+        root.setAttribute("data-lang", next);
+        root.setAttribute("lang", next === "zh" ? "zh-Hans" : "en");
+        try { localStorage.setItem("transclasefree.lang", next); } catch (e) {}
+        sync();
+      });
+    });
+    sync();
+  })();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>支持 — Transclase Free</title>
+<meta name="description" content="Transclase Free 支持与常见问题：如何开始翻译、是否需要联网、是否保存录音等。">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<script>
+  (function () {
+    var saved = null;
+    var q = null;
+    try { saved = localStorage.getItem("transclasefree.lang"); } catch (e) {}
+    try { q = new URLSearchParams(location.search).get("lang"); } catch (e) {}
+    var sys = (navigator.language || "en").toLowerCase().indexOf("zh") === 0 ? "zh" : "en";
+    var lang = (q === "zh" || q === "en") ? q : (saved || sys);
+    document.documentElement.setAttribute("data-lang", lang);
+    document.documentElement.setAttribute("lang", lang === "zh" ? "zh-Hans" : "en");
+  })();
+</script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="wordmark" href="index.html">
+    <span class="glyph" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span>Transclase Free</span>
+  </a>
+  <div class="nav-right">
+    <a href="support.html"><span class="zh">支持</span><span class="en">Support</span></a>
+    <a href="privacy.html"><span class="zh">隐私</span><span class="en">Privacy</span></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="zh">中文</button>
+      <button type="button" data-set="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="doc">
+      <h1><span class="zh">支持</span><span class="en">Support</span></h1>
+      <p class="lede">
+        <span class="zh">常见问题与联系方式。如果这里没有你的问题，直接发邮件给我们。</span>
+        <span class="en">Answers to common questions. If yours is not here, email us.</span>
+      </p>
+
+      <div class="faq">
+        <details>
+          <summary><span class="zh">怎么开始翻译？</span><span class="en">How do I start translating?</span></summary>
+          <p>
+            <span class="zh">打开 Transclase Free，点击底部的开始按钮，允许使用麦克风后即可开始说话。首次使用某种语言时，App 会提示下载对应的离线语言包。</span>
+            <span class="en">Open Transclase Free, tap the start button at the bottom, allow microphone access and start speaking. The first time you use a language, the app asks to download its offline language pack.</span>
+          </p>
+        </details>
+
+        <details>
+          <summary><span class="zh">需要联网吗？</span><span class="en">Does it need the internet?</span></summary>
+          <p>
+            <span class="zh">语音识别与翻译都在本机完成，下载语言包之后完全不需要联网。只有第一次下载语言包时需要一次网络连接。</span>
+            <span class="en">Speech recognition and translation run on device. After the language pack is downloaded, no network is needed at all — only the initial download requires a connection.</span>
+          </p>
+        </details>
+
+        <details>
+          <summary><span class="zh">支持哪些语言？</span><span class="en">Which languages are supported?</span></summary>
+          <p>
+            <span class="zh">识别与翻译使用系统的语言能力，可用语言取决于设备与系统版本。常见的英语、西班牙语、法语、德语、日语、韩语、中文等都包含在内，具体以 App 内的语言列表为准。</span>
+            <span class="en">Recognition and translation use the system's language capabilities, so availability depends on your device and OS version. Common languages — English, Spanish, French, German, Japanese, Korean, Chinese and more — are included; the list in the app is authoritative.</span>
+          </p>
+        </details>
+
+        <details>
+          <summary><span class="zh">会保存录音或逐字稿吗？</span><span class="en">Are recordings or transcripts saved?</span></summary>
+          <p>
+            <span class="zh">不会。免费版不保存录音，也不把字幕写入文件，内容只在内存中处理，关闭 App 后不会保留。</span>
+            <span class="en">No. The free version does not record audio or write transcripts to disk; captions exist only in memory and are gone when the app closes.</span>
+          </p>
+        </details>
+
+        <details>
+          <summary><span class="zh">怎么切换界面语言？</span><span class="en">How do I change the interface language?</span></summary>
+          <p>
+            <span class="zh">界面语言跟随系统。也可以在系统设置里单独为 App 指定语言：iOS 前往「设置 → Transclase Free → 语言」，Mac 前往「系统设置 → 通用 → 语言与地区 → 应用程序」。</span>
+            <span class="en">The interface follows your system language. You can also set it per app: on iOS go to Settings → Transclase Free → Language, on Mac to System Settings → General → Language &amp; Region → Applications.</span>
+          </p>
+        </details>
+
+        <details>
+          <summary><span class="zh">支持哪些设备？</span><span class="en">Which devices are supported?</span></summary>
+          <p>
+            <span class="zh">iPhone、iPad 与 Mac。需要 iOS 26 / iPadOS 26 / macOS 26 或更高版本。</span>
+            <span class="en">iPhone, iPad and Mac. Requires iOS 26, iPadOS 26 or macOS 26 or later.</span>
+          </p>
+        </details>
+
+        <details>
+          <summary><span class="zh">免费版和完整版有什么区别？</span><span class="en">What is the difference between the free and full version?</span></summary>
+          <p>
+            <span class="zh">免费版只保留最核心的实时翻译：实时双语字幕与系统离线翻译。工作区、AI 翻译助手等功能在完整版 Transclase 中提供。</span>
+            <span class="en">The free version keeps only the essentials: live bilingual captions and system offline translation. Workspaces and the AI assistant are part of the full version, Transclase.</span>
+          </p>
+        </details>
+
+        <details>
+          <summary><span class="zh">遇到问题怎么联系你们？</span><span class="en">How do I get in touch?</span></summary>
+          <p>
+            <span class="zh">发邮件到 <a href="mailto:leocadro@outlook.com">leocadro@outlook.com</a>，请附上设备型号、系统版本和问题描述，我们会尽快回复。</span>
+            <span class="en">Email <a href="mailto:leocadro@outlook.com">leocadro@outlook.com</a> with your device model, OS version and a description of the issue.</span>
+          </p>
+        </details>
+      </div>
+
+      <div class="contact-box">
+        <h2><span class="zh">联系我们</span><span class="en">Contact</span></h2>
+        <p>
+          <span class="zh">支持邮箱：<a href="mailto:leocadro@outlook.com">leocadro@outlook.com</a></span>
+          <span class="en">Support email: <a href="mailto:leocadro@outlook.com">leocadro@outlook.com</a></span>
+        </p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="foot">
+    <span>© 2026 Transclase</span>
+    <a href="privacy.html"><span class="zh">隐私政策</span><span class="en">Privacy</span></a>
+    <a href="support.html"><span class="zh">支持</span><span class="en">Support</span></a>
+    <a href="mailto:leocadro@outlook.com">leocadro@outlook.com</a>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var buttons = document.querySelectorAll(".lang button");
+    function sync() {
+      var lang = root.getAttribute("data-lang");
+      buttons.forEach(function (b) {
+        b.classList.toggle("active", b.getAttribute("data-set") === lang);
+      });
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var next = b.getAttribute("data-set");
+        root.setAttribute("data-lang", next);
+        root.setAttribute("lang", next === "zh" ? "zh-Hans" : "en");
+        try { localStorage.setItem("transclasefree.lang", next); } catch (e) {}
+        sync();
+      });
+    });
+    sync();
+  })();
+</script>
+
+</body>
+</html>
